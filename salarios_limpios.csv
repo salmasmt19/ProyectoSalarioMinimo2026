@@ -1,0 +1,367 @@
+﻿anio,numero_profesion,profesion,zona,salario_diario,salario_mensual,salario_anual
+2023,1,"Albañilería, oficial de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,1,"Albañilería, oficial de",Resto del pais,239.31,7179.3,87348.15
+2023,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Resto del pais,211.53,6345.9,77208.45
+2023,3,"Buldozer y/o traxcavo, operador(a) de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,3,"Buldozer y/o traxcavo, operador(a) de",Resto del pais,250.7,7521.0,91505.5
+2023,4,Cajero(a) de máquina registradora,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,4,Cajero(a) de máquina registradora,Resto del pais,215.21,6456.3,78551.65000000001
+2023,5,Cantinero(a) preparador de bebidas,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,5,Cantinero(a) preparador de bebidas,Resto del pais,219.61,6588.3,80157.65000000001
+2023,6,Carpintero(a) de obra negra,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,6,Carpintero(a) de obra negra,Resto del pais,239.31,7179.3,87348.15
+2023,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Resto del pais,235.37,7061.1,85910.05
+2023,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Resto del pais,242.34,7270.2,88454.1
+2023,9,"Colchones, oficial en fabricación y reparación de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,9,"Colchones, oficial en fabricación y reparación de",Resto del pais,221.78,6653.4,80949.7
+2023,10,"Colocador(a) de mosaicos y azulejos, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,10,"Colocador(a) de mosaicos y azulejos, oficial",Resto del pais,234.53,7035.9,85603.45
+2023,11,"Construcción de edificios y casas habitación, yesero(a) en",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,11,"Construcción de edificios y casas habitación, yesero(a) en",Resto del pais,223.35,6700.5,81522.75
+2023,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Resto del pais,217.49,6524.700000000001,79383.85
+2023,13,Costurero(a) en confección de ropa en talleres o fábricas,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,13,Costurero(a) en confección de ropa en talleres o fábricas,Resto del pais,214.9,6447.0,78438.5
+2023,14,Costurero(a) en confección de ropa en trabajo a domicilio,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,14,Costurero(a) en confección de ropa en trabajo a domicilio,Resto del pais,220.54,6616.2,80497.09999999999
+2023,15,Chofer acomodador(a) de automóviles en estacionamientos,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,15,Chofer acomodador(a) de automóviles en estacionamientos,Resto del pais,224.81,6744.3,82055.65
+2023,16,Chofer de camión de carga en general,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,16,Chofer de camión de carga en general,Resto del pais,244.22,7326.6,89140.3
+2023,17,Chofer de camioneta de carga en general,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,17,Chofer de camioneta de carga en general,Resto del pais,237.3,7119.0,86614.5
+2023,18,Chofer operador(a) de vehículos con grúa,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,18,Chofer operador(a) de vehículos con grúa,Resto del pais,228.27,6848.1,83318.55
+2023,19,"Draga, operador(a) de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,19,"Draga, operador(a) de",Resto del pais,253.01,7590.299999999999,92348.65
+2023,20,"Ebanista en fabricación y reparación de muebles, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,20,"Ebanista en fabricación y reparación de muebles, oficial",Resto del pais,238.76,7162.799999999999,87147.4
+2023,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Resto del pais,234.53,7035.9,85603.45
+2023,22,"Electricista en la reparación de automóviles y camiones, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,22,"Electricista en la reparación de automóviles y camiones, oficial",Resto del pais,236.8,7104.0,86432.0
+2023,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Resto del pais,228.27,6848.1,83318.55
+2023,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Resto del pais,210.92,6327.599999999999,76985.79999999999
+2023,25,Encargado(a) de bodega y/o almacén,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,25,Encargado(a) de bodega y/o almacén,Resto del pais,218.44,6553.2,79730.6
+2023,26,"Ferreterías y tlapalerías, dependiente(a) en",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,26,"Ferreterías y tlapalerías, dependiente(a) en",Resto del pais,222.81,6684.3,81325.65
+2023,27,Fogonero(a) de calderas de vapor,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,27,Fogonero(a) de calderas de vapor,Resto del pais,229.94,6898.2,83928.1
+2023,28,"Gasolinero(a), oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,28,"Gasolinero(a), oficial",Resto del pais,214.9,6447.0,78438.5
+2023,29,"Herrería, oficial de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,29,"Herrería, oficial de",Resto del pais,231.5,6945.0,84497.5
+2023,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Resto del pais,235.37,7061.1,85910.05
+2023,31,Jornalero(a) agrícola,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,31,Jornalero(a) agrícola,Resto del pais,234.52,7035.6,85599.8
+2023,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Resto del pais,216.53,6495.9,79033.45
+2023,33,Manejador(a) en granja avícola,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,33,Manejador(a) en granja avícola,Resto del pais,208.63,6258.9,76149.95
+2023,34,"Maquinaria agrícola, operador(a) de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,34,"Maquinaria agrícola, operador(a) de",Resto del pais,240.49,7214.700000000001,87778.85
+2023,35,"Máquinas para madera en general, oficial operador(a) de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,35,"Máquinas para madera en general, oficial operador(a) de",Resto del pais,229.94,6898.2,83928.1
+2023,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Resto del pais,247.15,7414.5,90209.75
+2023,37,"Montador(a) en talleres y fábricas de calzado, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,37,"Montador(a) en talleres y fábricas de calzado, oficial",Resto del pais,217.49,6524.700000000001,79383.85
+2023,38,Peluquero(a) y cultor(a) de belleza,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,38,Peluquero(a) y cultor(a) de belleza,Resto del pais,224.81,6744.3,82055.65
+2023,39,"Pintor(a) de automóviles y camiones, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,39,"Pintor(a) de automóviles y camiones, oficial",Resto del pais,231.5,6945.0,84497.5
+2023,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Resto del pais,229.94,6898.2,83928.1
+2023,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Resto del pais,215.21,6456.3,78551.65000000001
+2023,42,"Plomero(a) en instalaciones sanitarias, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,42,"Plomero(a) en instalaciones sanitarias, oficial",Resto del pais,230.35,6910.5,84077.75
+2023,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Resto del pais,238.76,7162.799999999999,87147.4
+2023,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Resto del pais,210.92,6327.599999999999,76985.79999999999
+2023,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Resto del pais,218.44,6553.2,79730.6
+2023,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Resto del pais,227.4,6822.0,83001.0
+2023,47,Reportero(a) en prensa diaria impresa,Frontera Norte,464.51,13935.3,169546.15
+2023,47,Reportero(a) en prensa diaria impresa,Resto del pais,464.51,13935.3,169546.15
+2023,48,Reportero(a) gráfico(a) en prensa diaria impresa,Frontera Norte,464.51,13935.3,169546.15
+2023,48,Reportero(a) gráfico(a) en prensa diaria impresa,Resto del pais,464.51,13935.3,169546.15
+2023,49,Repostero(a) o pastelero(a),Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,49,Repostero(a) o pastelero(a),Resto del pais,239.31,7179.3,87348.15
+2023,50,"Sastrería en trabajo a domicilio, oficial de",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,50,"Sastrería en trabajo a domicilio, oficial de",Resto del pais,240.49,7214.700000000001,87778.85
+2023,51,Secretario(a) auxiliar,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,51,Secretario(a) auxiliar,Resto del pais,246.65,7399.5,90027.25
+2023,52,Soldador(a) con soplete o con arco eléctrico,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,52,Soldador(a) con soplete o con arco eléctrico,Resto del pais,236.8,7104.0,86432.0
+2023,53,Tablajero(a) y/o carnicero(a) en mostrador,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,53,Tablajero(a) y/o carnicero(a) en mostrador,Resto del pais,224.81,6744.3,82055.65
+2023,54,"Tapicero(a) de vestiduras de automóviles, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,54,"Tapicero(a) de vestiduras de automóviles, oficial",Resto del pais,228.27,6848.1,83318.55
+2023,55,"Tapicero(a) en reparación de muebles, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,55,"Tapicero(a) en reparación de muebles, oficial",Resto del pais,228.27,6848.1,83318.55
+2023,56,Trabajador(a) del hogar,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,56,Trabajador(a) del hogar,Resto del pais,225.5,6765.0,82307.5
+2023,57,"Trabajador(a) social, técnico(a) en",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,57,"Trabajador(a) social, técnico(a) en",Resto del pais,267.21,8016.299999999999,97531.65
+2023,58,Vaquero(a) ordeñador a máquina,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,58,Vaquero(a) ordeñador a máquina,Resto del pais,210.92,6327.599999999999,76985.79999999999
+2023,59,Velador(a),Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,59,Velador(a),Resto del pais,214.9,6447.0,78438.5
+2023,60,Vendedor(a) de piso de aparatos de uso doméstico,Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,60,Vendedor(a) de piso de aparatos de uso doméstico,Resto del pais,220.54,6616.2,80497.09999999999
+2023,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Frontera Norte,312.41,9372.300000000001,114029.65000000001
+2023,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Resto del pais,217.49,6524.700000000001,79383.85
+2024,1,"Albañilería, oficial de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,1,"Albañilería, oficial de",Resto del pais,287.17,8615.1,104817.05
+2024,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Resto del pais,253.84,7615.2,92651.6
+2024,3,"Buldozer y/o traxcavo, operador(a) de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,3,"Buldozer y/o traxcavo, operador(a) de",Resto del pais,300.84,9025.199999999999,109806.59999999999
+2024,4,Cajero(a) de máquina registradora,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,4,Cajero(a) de máquina registradora,Resto del pais,258.25,7747.5,94261.25
+2024,5,Cantinero(a) preparador de bebidas,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,5,Cantinero(a) preparador de bebidas,Resto del pais,263.53,7905.9,96188.45
+2024,6,Carpintero(a) de obra negra,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,6,Carpintero(a) de obra negra,Resto del pais,287.17,8615.1,104817.05
+2024,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Resto del pais,282.44,8473.2,103090.6
+2024,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Resto del pais,290.81,8724.3,106145.65
+2024,9,"Colchones, oficial en fabricación y reparación de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,9,"Colchones, oficial en fabricación y reparación de",Resto del pais,266.14,7984.2,97141.09999999999
+2024,10,"Colocador(a) de mosaicos y azulejos, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,10,"Colocador(a) de mosaicos y azulejos, oficial",Resto del pais,281.44,8443.2,102725.6
+2024,11,"Construcción de edificios y casas habitación, yesero(a) en",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,11,"Construcción de edificios y casas habitación, yesero(a) en",Resto del pais,268.02,8040.599999999999,97827.29999999999
+2024,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Resto del pais,260.99,7829.700000000001,95261.35
+2024,13,Costurero(a) en confección de ropa en talleres o fábricas,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,13,Costurero(a) en confección de ropa en talleres o fábricas,Resto del pais,257.88,7736.4,94126.2
+2024,14,Costurero(a) en confección de ropa en trabajo a domicilio,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,14,Costurero(a) en confección de ropa en trabajo a domicilio,Resto del pais,264.65,7939.499999999999,96597.24999999999
+2024,15,Chofer acomodador(a) de automóviles en estacionamientos,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,15,Chofer acomodador(a) de automóviles en estacionamientos,Resto del pais,269.77,8093.099999999999,98466.04999999999
+2024,16,Chofer de camión de carga en general,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,16,Chofer de camión de carga en general,Resto del pais,293.06,8791.8,106966.9
+2024,17,Chofer de camioneta de carga en general,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,17,Chofer de camioneta de carga en general,Resto del pais,284.76,8542.8,103937.4
+2024,18,Chofer operador(a) de vehículos con grúa,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,18,Chofer operador(a) de vehículos con grúa,Resto del pais,273.92,8217.6,99980.8
+2024,19,"Draga, operador(a) de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,19,"Draga, operador(a) de",Resto del pais,303.61,9108.300000000001,110817.65000000001
+2024,20,"Ebanista en fabricación y reparación de muebles, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,20,"Ebanista en fabricación y reparación de muebles, oficial",Resto del pais,286.51,8595.3,104576.15
+2024,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Resto del pais,281.44,8443.2,102725.6
+2024,22,"Electricista en la reparación de automóviles y camiones, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,22,"Electricista en la reparación de automóviles y camiones, oficial",Resto del pais,284.16,8524.800000000001,103718.40000000001
+2024,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Resto del pais,273.92,8217.6,99980.8
+2024,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Resto del pais,253.1,7593.0,92381.5
+2024,25,Encargado(a) de bodega y/o almacén,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,25,Encargado(a) de bodega y/o almacén,Resto del pais,262.13,7863.9,95677.45
+2024,26,"Ferreterías y tlapalerías, dependiente(a) en",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,26,"Ferreterías y tlapalerías, dependiente(a) en",Resto del pais,267.37,8021.1,97590.05
+2024,27,Fogonero(a) de calderas de vapor,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,27,Fogonero(a) de calderas de vapor,Resto del pais,275.93,8277.9,100714.45
+2024,28,"Gasolinero(a), oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,28,"Gasolinero(a), oficial",Resto del pais,257.88,7736.4,94126.2
+2024,29,"Herrería, oficial de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,29,"Herrería, oficial de",Resto del pais,277.8,8334.0,101397.0
+2024,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Resto del pais,282.44,8473.2,103090.6
+2024,31,Jornalero(a) agrícola,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,31,Jornalero(a) agrícola,Resto del pais,281.42,8442.6,102718.3
+2024,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Resto del pais,259.82,7794.599999999999,94834.3
+2024,33,Manejador(a) en granja avícola,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,33,Manejador(a) en granja avícola,Resto del pais,250.36,7510.8,91381.40000000001
+2024,34,"Maquinaria agrícola, operador(a) de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,34,"Maquinaria agrícola, operador(a) de",Resto del pais,288.59,8657.699999999999,105335.34999999999
+2024,35,"Máquinas para madera en general, oficial operador(a) de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,35,"Máquinas para madera en general, oficial operador(a) de",Resto del pais,275.93,8277.9,100714.45
+2024,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Resto del pais,296.58,8897.4,108251.7
+2024,37,"Montador(a) en talleres y fábricas de calzado, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,37,"Montador(a) en talleres y fábricas de calzado, oficial",Resto del pais,260.99,7829.700000000001,95261.35
+2024,38,Peluquero(a) y cultor(a) de belleza,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,38,Peluquero(a) y cultor(a) de belleza,Resto del pais,269.77,8093.099999999999,98466.04999999999
+2024,39,"Pintor(a) de automóviles y camiones, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,39,"Pintor(a) de automóviles y camiones, oficial",Resto del pais,277.8,8334.0,101397.0
+2024,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Resto del pais,275.93,8277.9,100714.45
+2024,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Resto del pais,258.25,7747.5,94261.25
+2024,42,"Plomero(a) en instalaciones sanitarias, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,42,"Plomero(a) en instalaciones sanitarias, oficial",Resto del pais,276.42,8292.6,100893.3
+2024,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Resto del pais,286.51,8595.3,104576.15
+2024,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Resto del pais,253.1,7593.0,92381.5
+2024,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Resto del pais,262.13,7863.9,95677.45
+2024,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Resto del pais,272.88,8186.4,99601.2
+2024,47,Reportero(a) en prensa diaria impresa,Frontera Norte,557.41,16722.3,203454.65
+2024,47,Reportero(a) en prensa diaria impresa,Resto del pais,557.41,16722.3,203454.65
+2024,48,Reportero(a) gráfico(a) en prensa diaria impresa,Frontera Norte,557.41,16722.3,203454.65
+2024,48,Reportero(a) gráfico(a) en prensa diaria impresa,Resto del pais,557.41,16722.3,203454.65
+2024,49,Repostero(a) o pastelero(a),Frontera Norte,374.89,11246.699999999999,136834.85
+2024,49,Repostero(a) o pastelero(a),Resto del pais,287.17,8615.1,104817.05
+2024,50,"Sastrería en trabajo a domicilio, oficial de",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,50,"Sastrería en trabajo a domicilio, oficial de",Resto del pais,288.59,8657.699999999999,105335.34999999999
+2024,51,Secretario(a) auxiliar,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,51,Secretario(a) auxiliar,Resto del pais,295.98,8879.400000000001,108032.70000000001
+2024,52,Soldador(a) con soplete o con arco eléctrico,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,52,Soldador(a) con soplete o con arco eléctrico,Resto del pais,284.16,8524.800000000001,103718.40000000001
+2024,53,Tablajero(a) y/o carnicero(a) en mostrador,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,53,Tablajero(a) y/o carnicero(a) en mostrador,Resto del pais,269.77,8093.099999999999,98466.04999999999
+2024,54,"Tapicero(a) de vestiduras de automóviles, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,54,"Tapicero(a) de vestiduras de automóviles, oficial",Resto del pais,273.92,8217.6,99980.8
+2024,55,"Tapicero(a) en reparación de muebles, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,55,"Tapicero(a) en reparación de muebles, oficial",Resto del pais,273.92,8217.6,99980.8
+2024,56,Trabajador(a) del hogar,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,56,Trabajador(a) del hogar,Resto del pais,270.6,8118.000000000001,98769.00000000001
+2024,57,"Trabajador(a) social, técnico(a) en",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,57,"Trabajador(a) social, técnico(a) en",Resto del pais,320.65,9619.5,117037.24999999999
+2024,58,Vaquero(a) ordeñador a máquina,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,58,Vaquero(a) ordeñador a máquina,Resto del pais,253.1,7593.0,92381.5
+2024,59,Velador(a),Frontera Norte,374.89,11246.699999999999,136834.85
+2024,59,Velador(a),Resto del pais,257.88,7736.4,94126.2
+2024,60,Vendedor(a) de piso de aparatos de uso doméstico,Frontera Norte,374.89,11246.699999999999,136834.85
+2024,60,Vendedor(a) de piso de aparatos de uso doméstico,Resto del pais,264.65,7939.499999999999,96597.24999999999
+2024,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Frontera Norte,374.89,11246.699999999999,136834.85
+2024,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Resto del pais,260.99,7829.700000000001,95261.35
+2025,1,"Albañilería, oficial de",Frontera Norte,419.88,12596.4,153256.2
+2025,1,"Albañilería, oficial de",Resto del pais,321.63,9648.9,117394.95
+2025,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Frontera Norte,419.88,12596.4,153256.2
+2025,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Resto del pais,284.3,8529.0,103769.5
+2025,3,"Buldózer y/o traxcavo, operador(a) de",Frontera Norte,419.88,12596.4,153256.2
+2025,3,"Buldózer y/o traxcavo, operador(a) de",Resto del pais,336.94,10108.2,122983.1
+2025,4,Cajero(a) de máquina registradora,Frontera Norte,419.88,12596.4,153256.2
+2025,4,Cajero(a) de máquina registradora,Resto del pais,289.24,8677.2,105572.6
+2025,5,Cantinero(a) preparador de bebidas,Frontera Norte,419.88,12596.4,153256.2
+2025,5,Cantinero(a) preparador de bebidas,Resto del pais,295.15,8854.5,107729.74999999999
+2025,6,Carpintero(a) de obra negra,Frontera Norte,419.88,12596.4,153256.2
+2025,6,Carpintero(a) de obra negra,Resto del pais,321.63,9648.9,117394.95
+2025,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Resto del pais,316.33,9489.9,115460.45
+2025,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Frontera Norte,419.88,12596.4,153256.2
+2025,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Resto del pais,325.71,9771.3,118884.15
+2025,9,"Colchones, oficial en fabricación y reparación de",Frontera Norte,419.88,12596.4,153256.2
+2025,9,"Colchones, oficial en fabricación y reparación de",Resto del pais,298.08,8942.4,108799.2
+2025,10,"Colocador(a) de mosaicos y azulejos, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,10,"Colocador(a) de mosaicos y azulejos, oficial",Resto del pais,315.21,9456.3,115051.65
+2025,11,"Construcción de edificios y casas habitación, yesero(a) en",Frontera Norte,419.88,12596.4,153256.2
+2025,11,"Construcción de edificios y casas habitación, yesero(a) en",Resto del pais,300.18,9005.4,109565.7
+2025,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Resto del pais,292.31,8769.3,106693.15
+2025,13,Costurero(a) en confección de ropa en talleres o fábricas,Frontera Norte,419.88,12596.4,153256.2
+2025,13,Costurero(a) en confección de ropa en talleres o fábricas,Resto del pais,288.83,8664.9,105422.95
+2025,14,Costurero(a) en confección de ropa en trabajo a domicilio,Frontera Norte,419.88,12596.4,153256.2
+2025,14,Costurero(a) en confección de ropa en trabajo a domicilio,Resto del pais,296.41,8892.300000000001,108189.65000000001
+2025,15,Chofer acomodador(a) de automóviles en estacionamientos,Frontera Norte,419.88,12596.4,153256.2
+2025,15,Chofer acomodador(a) de automóviles en estacionamientos,Resto del pais,302.14,9064.199999999999,110281.09999999999
+2025,16,Chofer de camión de carga en general,Frontera Norte,419.88,12596.4,153256.2
+2025,16,Chofer de camión de carga en general,Resto del pais,328.23,9846.900000000001,119803.95000000001
+2025,17,Chofer de camioneta de carga en general,Frontera Norte,419.88,12596.4,153256.2
+2025,17,Chofer de camioneta de carga en general,Resto del pais,318.93,9567.9,116409.45
+2025,18,Chofer operador(a) de vehículos con grúa,Frontera Norte,419.88,12596.4,153256.2
+2025,18,Chofer operador(a) de vehículos con grúa,Resto del pais,306.79,9203.7,111978.35
+2025,19,"Draga, operador(a) de",Frontera Norte,419.88,12596.4,153256.2
+2025,19,"Draga, operador(a) de",Resto del pais,340.04,10201.2,124114.6
+2025,20,"Ebanista en fabricación y reparación de muebles, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,20,"Ebanista en fabricación y reparación de muebles, oficial",Resto del pais,320.89,9626.699999999999,117124.84999999999
+2025,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Resto del pais,315.21,9456.3,115051.65
+2025,22,"Electricista en la reparación de automóviles y camiones, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,22,"Electricista en la reparación de automóviles y camiones, oficial",Resto del pais,318.26,9547.8,116164.9
+2025,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Resto del pais,306.79,9203.7,111978.35
+2025,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Frontera Norte,419.88,12596.4,153256.2
+2025,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Resto del pais,283.47,8504.1,103466.55
+2025,25,Encargado(a) de bodega y/o almacén,Frontera Norte,419.88,12596.4,153256.2
+2025,25,Encargado(a) de bodega y/o almacén,Resto del pais,293.59,8807.699999999999,107160.34999999999
+2025,26,"Ferreterías y tlapalerías, dependiente(a) en",Frontera Norte,419.88,12596.4,153256.2
+2025,26,"Ferreterías y tlapalerías, dependiente(a) en",Resto del pais,299.45,8983.5,109299.25
+2025,27,Fogonero(a) de calderas de vapor,Frontera Norte,419.88,12596.4,153256.2
+2025,27,Fogonero(a) de calderas de vapor,Resto del pais,309.04,9271.2,112799.6
+2025,28,"Gasolinero(a), oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,28,"Gasolinero(a), oficial",Resto del pais,288.83,8664.9,105422.95
+2025,29,"Herrería, oficial de",Frontera Norte,419.88,12596.4,153256.2
+2025,29,"Herrería, oficial de",Resto del pais,311.14,9334.199999999999,113566.09999999999
+2025,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Resto del pais,316.33,9489.9,115460.45
+2025,31,Jornalero(a) agrícola y/o trabajador(a) del campo,Frontera Norte,419.88,12596.4,153256.2
+2025,31,Jornalero(a) agrícola y/o trabajador(a) del campo,Resto del pais,315.19,9455.7,115044.35
+2025,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Frontera Norte,419.88,12596.4,153256.2
+2025,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Resto del pais,291.0,8730.0,106215.0
+2025,33,Manejador(a) en granja avícola,Frontera Norte,419.88,12596.4,153256.2
+2025,33,Manejador(a) en granja avícola,Resto del pais,280.4,8412.0,102345.99999999999
+2025,34,"Maquinaria agrícola, operador(a) de",Frontera Norte,419.88,12596.4,153256.2
+2025,34,"Maquinaria agrícola, operador(a) de",Resto del pais,323.22,9696.6,117975.3
+2025,35,"Máquinas para madera en general, oficial operador(a) de",Frontera Norte,419.88,12596.4,153256.2
+2025,35,"Máquinas para madera en general, oficial operador(a) de",Resto del pais,309.04,9271.2,112799.6
+2025,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Resto del pais,332.17,9965.1,121242.05
+2025,37,"Montador(a) en talleres y fábricas de calzado, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,37,"Montador(a) en talleres y fábricas de calzado, oficial",Resto del pais,292.31,8769.3,106693.15
+2025,38,Peluquero(a) y cultor(a) de belleza,Frontera Norte,419.88,12596.4,153256.2
+2025,38,Peluquero(a) y cultor(a) de belleza,Resto del pais,302.14,9064.199999999999,110281.09999999999
+2025,39,"Pintor(a) de automóviles y camiones, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,39,"Pintor(a) de automóviles y camiones, oficial",Resto del pais,311.14,9334.199999999999,113566.09999999999
+2025,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Resto del pais,309.04,9271.2,112799.6
+2025,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Frontera Norte,419.88,12596.4,153256.2
+2025,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Resto del pais,289.24,8677.2,105572.6
+2025,42,"Plomero(a) en instalaciones sanitarias, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,42,"Plomero(a) en instalaciones sanitarias, oficial",Resto del pais,309.59,9287.699999999999,113000.34999999999
+2025,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Resto del pais,320.89,9626.699999999999,117124.84999999999
+2025,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Frontera Norte,419.88,12596.4,153256.2
+2025,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Resto del pais,283.47,8504.1,103466.55
+2025,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Frontera Norte,419.88,12596.4,153256.2
+2025,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Resto del pais,293.59,8807.699999999999,107160.34999999999
+2025,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Resto del pais,305.63,9168.9,111554.95
+2025,47,Reportero(a) en prensa diaria impresa,Frontera Norte,624.3,18729.0,227869.49999999997
+2025,47,Reportero(a) en prensa diaria impresa,Resto del pais,624.3,18729.0,227869.49999999997
+2025,48,Reportero(a) gráfico(a) en prensa diaria impresa,Frontera Norte,624.3,18729.0,227869.49999999997
+2025,48,Reportero(a) gráfico(a) en prensa diaria impresa,Resto del pais,624.3,18729.0,227869.49999999997
+2025,49,Repostero(a) o pastelero(a),Frontera Norte,419.88,12596.4,153256.2
+2025,49,Repostero(a) o pastelero(a),Resto del pais,321.63,9648.9,117394.95
+2025,50,"Sastrería en trabajo a domicilio, oficial de",Frontera Norte,419.88,12596.4,153256.2
+2025,50,"Sastrería en trabajo a domicilio, oficial de",Resto del pais,323.22,9696.6,117975.3
+2025,51,Secretario(a) auxiliar,Frontera Norte,419.88,12596.4,153256.2
+2025,51,Secretario(a) auxiliar,Resto del pais,331.5,9945.0,120997.5
+2025,52,Soldador(a) con soplete o con arco eléctrico,Frontera Norte,419.88,12596.4,153256.2
+2025,52,Soldador(a) con soplete o con arco eléctrico,Resto del pais,318.26,9547.8,116164.9
+2025,53,Tablajero(a) y/o carnicero(a) en mostrador,Frontera Norte,419.88,12596.4,153256.2
+2025,53,Tablajero(a) y/o carnicero(a) en mostrador,Resto del pais,302.14,9064.199999999999,110281.09999999999
+2025,54,"Tapicero(a) de vestiduras de automóviles, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,54,"Tapicero(a) de vestiduras de automóviles, oficial",Resto del pais,306.79,9203.7,111978.35
+2025,55,"Tapicero(a) en reparación de muebles, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,55,"Tapicero(a) en reparación de muebles, oficial",Resto del pais,306.79,9203.7,111978.35
+2025,56,Trabajador(a) del hogar,Frontera Norte,419.88,12596.4,153256.2
+2025,56,Trabajador(a) del hogar,Resto del pais,303.07,9092.1,110620.55
+2025,57,"Trabajador(a) social, técnico(a) en",Frontera Norte,419.88,12596.4,153256.2
+2025,57,"Trabajador(a) social, técnico(a) en",Resto del pais,359.13,10773.9,131082.45
+2025,58,Vaquero(a) ordeñador a máquina,Frontera Norte,419.88,12596.4,153256.2
+2025,58,Vaquero(a) ordeñador a máquina,Resto del pais,283.47,8504.1,103466.55
+2025,59,Velador(a),Frontera Norte,419.88,12596.4,153256.2
+2025,59,Velador(a),Resto del pais,288.83,8664.9,105422.95
+2025,60,Vendedor(a) de piso de aparatos de uso doméstico,Frontera Norte,419.88,12596.4,153256.2
+2025,60,Vendedor(a) de piso de aparatos de uso doméstico,Resto del pais,296.41,8892.300000000001,108189.65000000001
+2025,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Frontera Norte,419.88,12596.4,153256.2
+2025,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Resto del pais,292.31,8769.3,106693.15

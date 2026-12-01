@@ -1,0 +1,367 @@
+﻿anio,numero_profesion,profesion,zona,salario_diario
+2023,1,"Albañilería, oficial de",Frontera Norte,312.41
+2023,1,"Albañilería, oficial de",Resto del pais,239.31
+2023,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Frontera Norte,312.41
+2023,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Resto del pais,211.53
+2023,3,"Buldozer y/o traxcavo, operador(a) de",Frontera Norte,312.41
+2023,3,"Buldozer y/o traxcavo, operador(a) de",Resto del pais,250.7
+2023,4,Cajero(a) de máquina registradora,Frontera Norte,312.41
+2023,4,Cajero(a) de máquina registradora,Resto del pais,215.21
+2023,5,Cantinero(a) preparador de bebidas,Frontera Norte,312.41
+2023,5,Cantinero(a) preparador de bebidas,Resto del pais,219.61
+2023,6,Carpintero(a) de obra negra,Frontera Norte,312.41
+2023,6,Carpintero(a) de obra negra,Resto del pais,239.31
+2023,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Frontera Norte,312.41
+2023,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Resto del pais,235.37
+2023,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Frontera Norte,312.41
+2023,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Resto del pais,242.34
+2023,9,"Colchones, oficial en fabricación y reparación de",Frontera Norte,312.41
+2023,9,"Colchones, oficial en fabricación y reparación de",Resto del pais,221.78
+2023,10,"Colocador(a) de mosaicos y azulejos, oficial",Frontera Norte,312.41
+2023,10,"Colocador(a) de mosaicos y azulejos, oficial",Resto del pais,234.53
+2023,11,"Construcción de edificios y casas habitación, yesero(a) en",Frontera Norte,312.41
+2023,11,"Construcción de edificios y casas habitación, yesero(a) en",Resto del pais,223.35
+2023,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Frontera Norte,312.41
+2023,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Resto del pais,217.49
+2023,13,Costurero(a) en confección de ropa en talleres o fábricas,Frontera Norte,312.41
+2023,13,Costurero(a) en confección de ropa en talleres o fábricas,Resto del pais,214.9
+2023,14,Costurero(a) en confección de ropa en trabajo a domicilio,Frontera Norte,312.41
+2023,14,Costurero(a) en confección de ropa en trabajo a domicilio,Resto del pais,220.54
+2023,15,Chofer acomodador(a) de automóviles en estacionamientos,Frontera Norte,312.41
+2023,15,Chofer acomodador(a) de automóviles en estacionamientos,Resto del pais,224.81
+2023,16,Chofer de camión de carga en general,Frontera Norte,312.41
+2023,16,Chofer de camión de carga en general,Resto del pais,244.22
+2023,17,Chofer de camioneta de carga en general,Frontera Norte,312.41
+2023,17,Chofer de camioneta de carga en general,Resto del pais,237.3
+2023,18,Chofer operador(a) de vehículos con grúa,Frontera Norte,312.41
+2023,18,Chofer operador(a) de vehículos con grúa,Resto del pais,228.27
+2023,19,"Draga, operador(a) de",Frontera Norte,312.41
+2023,19,"Draga, operador(a) de",Resto del pais,253.01
+2023,20,"Ebanista en fabricación y reparación de muebles, oficial",Frontera Norte,312.41
+2023,20,"Ebanista en fabricación y reparación de muebles, oficial",Resto del pais,238.76
+2023,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Frontera Norte,312.41
+2023,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Resto del pais,234.53
+2023,22,"Electricista en la reparación de automóviles y camiones, oficial",Frontera Norte,312.41
+2023,22,"Electricista en la reparación de automóviles y camiones, oficial",Resto del pais,236.8
+2023,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Frontera Norte,312.41
+2023,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Resto del pais,228.27
+2023,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Frontera Norte,312.41
+2023,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Resto del pais,210.92
+2023,25,Encargado(a) de bodega y/o almacén,Frontera Norte,312.41
+2023,25,Encargado(a) de bodega y/o almacén,Resto del pais,218.44
+2023,26,"Ferreterías y tlapalerías, dependiente(a) en",Frontera Norte,312.41
+2023,26,"Ferreterías y tlapalerías, dependiente(a) en",Resto del pais,222.81
+2023,27,Fogonero(a) de calderas de vapor,Frontera Norte,312.41
+2023,27,Fogonero(a) de calderas de vapor,Resto del pais,229.94
+2023,28,"Gasolinero(a), oficial",Frontera Norte,312.41
+2023,28,"Gasolinero(a), oficial",Resto del pais,214.9
+2023,29,"Herrería, oficial de",Frontera Norte,312.41
+2023,29,"Herrería, oficial de",Resto del pais,231.5
+2023,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Frontera Norte,312.41
+2023,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Resto del pais,235.37
+2023,31,Jornalero(a) agrícola,Frontera Norte,312.41
+2023,31,Jornalero(a) agrícola,Resto del pais,234.52
+2023,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Frontera Norte,312.41
+2023,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Resto del pais,216.53
+2023,33,Manejador(a) en granja avícola,Frontera Norte,312.41
+2023,33,Manejador(a) en granja avícola,Resto del pais,208.63
+2023,34,"Maquinaria agrícola, operador(a) de",Frontera Norte,312.41
+2023,34,"Maquinaria agrícola, operador(a) de",Resto del pais,240.49
+2023,35,"Máquinas para madera en general, oficial operador(a) de",Frontera Norte,312.41
+2023,35,"Máquinas para madera en general, oficial operador(a) de",Resto del pais,229.94
+2023,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Frontera Norte,312.41
+2023,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Resto del pais,247.15
+2023,37,"Montador(a) en talleres y fábricas de calzado, oficial",Frontera Norte,312.41
+2023,37,"Montador(a) en talleres y fábricas de calzado, oficial",Resto del pais,217.49
+2023,38,Peluquero(a) y cultor(a) de belleza,Frontera Norte,312.41
+2023,38,Peluquero(a) y cultor(a) de belleza,Resto del pais,224.81
+2023,39,"Pintor(a) de automóviles y camiones, oficial",Frontera Norte,312.41
+2023,39,"Pintor(a) de automóviles y camiones, oficial",Resto del pais,231.5
+2023,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Frontera Norte,312.41
+2023,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Resto del pais,229.94
+2023,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Frontera Norte,312.41
+2023,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Resto del pais,215.21
+2023,42,"Plomero(a) en instalaciones sanitarias, oficial",Frontera Norte,312.41
+2023,42,"Plomero(a) en instalaciones sanitarias, oficial",Resto del pais,230.35
+2023,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Frontera Norte,312.41
+2023,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Resto del pais,238.76
+2023,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Frontera Norte,312.41
+2023,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Resto del pais,210.92
+2023,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Frontera Norte,312.41
+2023,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Resto del pais,218.44
+2023,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Frontera Norte,312.41
+2023,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Resto del pais,227.4
+2023,47,Reportero(a) en prensa diaria impresa,Frontera Norte,464.51
+2023,47,Reportero(a) en prensa diaria impresa,Resto del pais,464.51
+2023,48,Reportero(a) gráfico(a) en prensa diaria impresa,Frontera Norte,464.51
+2023,48,Reportero(a) gráfico(a) en prensa diaria impresa,Resto del pais,464.51
+2023,49,Repostero(a) o pastelero(a),Frontera Norte,312.41
+2023,49,Repostero(a) o pastelero(a),Resto del pais,239.31
+2023,50,"Sastrería en trabajo a domicilio, oficial de",Frontera Norte,312.41
+2023,50,"Sastrería en trabajo a domicilio, oficial de",Resto del pais,240.49
+2023,51,Secretario(a) auxiliar,Frontera Norte,312.41
+2023,51,Secretario(a) auxiliar,Resto del pais,246.65
+2023,52,Soldador(a) con soplete o con arco eléctrico,Frontera Norte,312.41
+2023,52,Soldador(a) con soplete o con arco eléctrico,Resto del pais,236.8
+2023,53,Tablajero(a) y/o carnicero(a) en mostrador,Frontera Norte,312.41
+2023,53,Tablajero(a) y/o carnicero(a) en mostrador,Resto del pais,224.81
+2023,54,"Tapicero(a) de vestiduras de automóviles, oficial",Frontera Norte,312.41
+2023,54,"Tapicero(a) de vestiduras de automóviles, oficial",Resto del pais,228.27
+2023,55,"Tapicero(a) en reparación de muebles, oficial",Frontera Norte,312.41
+2023,55,"Tapicero(a) en reparación de muebles, oficial",Resto del pais,228.27
+2023,56,Trabajador(a) del hogar,Frontera Norte,312.41
+2023,56,Trabajador(a) del hogar,Resto del pais,225.5
+2023,57,"Trabajador(a) social, técnico(a) en",Frontera Norte,312.41
+2023,57,"Trabajador(a) social, técnico(a) en",Resto del pais,267.21
+2023,58,Vaquero(a) ordeñador a máquina,Frontera Norte,312.41
+2023,58,Vaquero(a) ordeñador a máquina,Resto del pais,210.92
+2023,59,Velador(a),Frontera Norte,312.41
+2023,59,Velador(a),Resto del pais,214.9
+2023,60,Vendedor(a) de piso de aparatos de uso doméstico,Frontera Norte,312.41
+2023,60,Vendedor(a) de piso de aparatos de uso doméstico,Resto del pais,220.54
+2023,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Frontera Norte,312.41
+2023,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Resto del pais,217.49
+2024,1,"Albañilería, oficial de",Frontera Norte,374.89
+2024,1,"Albañilería, oficial de",Resto del pais,287.17
+2024,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Frontera Norte,374.89
+2024,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Resto del pais,253.84
+2024,3,"Buldozer y/o traxcavo, operador(a) de",Frontera Norte,374.89
+2024,3,"Buldozer y/o traxcavo, operador(a) de",Resto del pais,300.84
+2024,4,Cajero(a) de máquina registradora,Frontera Norte,374.89
+2024,4,Cajero(a) de máquina registradora,Resto del pais,258.25
+2024,5,Cantinero(a) preparador de bebidas,Frontera Norte,374.89
+2024,5,Cantinero(a) preparador de bebidas,Resto del pais,263.53
+2024,6,Carpintero(a) de obra negra,Frontera Norte,374.89
+2024,6,Carpintero(a) de obra negra,Resto del pais,287.17
+2024,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Frontera Norte,374.89
+2024,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Resto del pais,282.44
+2024,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Frontera Norte,374.89
+2024,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Resto del pais,290.81
+2024,9,"Colchones, oficial en fabricación y reparación de",Frontera Norte,374.89
+2024,9,"Colchones, oficial en fabricación y reparación de",Resto del pais,266.14
+2024,10,"Colocador(a) de mosaicos y azulejos, oficial",Frontera Norte,374.89
+2024,10,"Colocador(a) de mosaicos y azulejos, oficial",Resto del pais,281.44
+2024,11,"Construcción de edificios y casas habitación, yesero(a) en",Frontera Norte,374.89
+2024,11,"Construcción de edificios y casas habitación, yesero(a) en",Resto del pais,268.02
+2024,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Frontera Norte,374.89
+2024,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Resto del pais,260.99
+2024,13,Costurero(a) en confección de ropa en talleres o fábricas,Frontera Norte,374.89
+2024,13,Costurero(a) en confección de ropa en talleres o fábricas,Resto del pais,257.88
+2024,14,Costurero(a) en confección de ropa en trabajo a domicilio,Frontera Norte,374.89
+2024,14,Costurero(a) en confección de ropa en trabajo a domicilio,Resto del pais,264.65
+2024,15,Chofer acomodador(a) de automóviles en estacionamientos,Frontera Norte,374.89
+2024,15,Chofer acomodador(a) de automóviles en estacionamientos,Resto del pais,269.77
+2024,16,Chofer de camión de carga en general,Frontera Norte,374.89
+2024,16,Chofer de camión de carga en general,Resto del pais,293.06
+2024,17,Chofer de camioneta de carga en general,Frontera Norte,374.89
+2024,17,Chofer de camioneta de carga en general,Resto del pais,284.76
+2024,18,Chofer operador(a) de vehículos con grúa,Frontera Norte,374.89
+2024,18,Chofer operador(a) de vehículos con grúa,Resto del pais,273.92
+2024,19,"Draga, operador(a) de",Frontera Norte,374.89
+2024,19,"Draga, operador(a) de",Resto del pais,303.61
+2024,20,"Ebanista en fabricación y reparación de muebles, oficial",Frontera Norte,374.89
+2024,20,"Ebanista en fabricación y reparación de muebles, oficial",Resto del pais,286.51
+2024,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Frontera Norte,374.89
+2024,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Resto del pais,281.44
+2024,22,"Electricista en la reparación de automóviles y camiones, oficial",Frontera Norte,374.89
+2024,22,"Electricista en la reparación de automóviles y camiones, oficial",Resto del pais,284.16
+2024,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Frontera Norte,374.89
+2024,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Resto del pais,273.92
+2024,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Frontera Norte,374.89
+2024,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Resto del pais,253.1
+2024,25,Encargado(a) de bodega y/o almacén,Frontera Norte,374.89
+2024,25,Encargado(a) de bodega y/o almacén,Resto del pais,262.13
+2024,26,"Ferreterías y tlapalerías, dependiente(a) en",Frontera Norte,374.89
+2024,26,"Ferreterías y tlapalerías, dependiente(a) en",Resto del pais,267.37
+2024,27,Fogonero(a) de calderas de vapor,Frontera Norte,374.89
+2024,27,Fogonero(a) de calderas de vapor,Resto del pais,275.93
+2024,28,"Gasolinero(a), oficial",Frontera Norte,374.89
+2024,28,"Gasolinero(a), oficial",Resto del pais,257.88
+2024,29,"Herrería, oficial de",Frontera Norte,374.89
+2024,29,"Herrería, oficial de",Resto del pais,277.8
+2024,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Frontera Norte,374.89
+2024,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Resto del pais,282.44
+2024,31,Jornalero(a) agrícola,Frontera Norte,374.89
+2024,31,Jornalero(a) agrícola,Resto del pais,281.42
+2024,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Frontera Norte,374.89
+2024,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Resto del pais,259.82
+2024,33,Manejador(a) en granja avícola,Frontera Norte,374.89
+2024,33,Manejador(a) en granja avícola,Resto del pais,250.36
+2024,34,"Maquinaria agrícola, operador(a) de",Frontera Norte,374.89
+2024,34,"Maquinaria agrícola, operador(a) de",Resto del pais,288.59
+2024,35,"Máquinas para madera en general, oficial operador(a) de",Frontera Norte,374.89
+2024,35,"Máquinas para madera en general, oficial operador(a) de",Resto del pais,275.93
+2024,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Frontera Norte,374.89
+2024,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Resto del pais,296.58
+2024,37,"Montador(a) en talleres y fábricas de calzado, oficial",Frontera Norte,374.89
+2024,37,"Montador(a) en talleres y fábricas de calzado, oficial",Resto del pais,260.99
+2024,38,Peluquero(a) y cultor(a) de belleza,Frontera Norte,374.89
+2024,38,Peluquero(a) y cultor(a) de belleza,Resto del pais,269.77
+2024,39,"Pintor(a) de automóviles y camiones, oficial",Frontera Norte,374.89
+2024,39,"Pintor(a) de automóviles y camiones, oficial",Resto del pais,277.8
+2024,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Frontera Norte,374.89
+2024,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Resto del pais,275.93
+2024,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Frontera Norte,374.89
+2024,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Resto del pais,258.25
+2024,42,"Plomero(a) en instalaciones sanitarias, oficial",Frontera Norte,374.89
+2024,42,"Plomero(a) en instalaciones sanitarias, oficial",Resto del pais,276.42
+2024,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Frontera Norte,374.89
+2024,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Resto del pais,286.51
+2024,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Frontera Norte,374.89
+2024,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Resto del pais,253.1
+2024,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Frontera Norte,374.89
+2024,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Resto del pais,262.13
+2024,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Frontera Norte,374.89
+2024,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Resto del pais,272.88
+2024,47,Reportero(a) en prensa diaria impresa,Frontera Norte,557.41
+2024,47,Reportero(a) en prensa diaria impresa,Resto del pais,557.41
+2024,48,Reportero(a) gráfico(a) en prensa diaria impresa,Frontera Norte,557.41
+2024,48,Reportero(a) gráfico(a) en prensa diaria impresa,Resto del pais,557.41
+2024,49,Repostero(a) o pastelero(a),Frontera Norte,374.89
+2024,49,Repostero(a) o pastelero(a),Resto del pais,287.17
+2024,50,"Sastrería en trabajo a domicilio, oficial de",Frontera Norte,374.89
+2024,50,"Sastrería en trabajo a domicilio, oficial de",Resto del pais,288.59
+2024,51,Secretario(a) auxiliar,Frontera Norte,374.89
+2024,51,Secretario(a) auxiliar,Resto del pais,295.98
+2024,52,Soldador(a) con soplete o con arco eléctrico,Frontera Norte,374.89
+2024,52,Soldador(a) con soplete o con arco eléctrico,Resto del pais,284.16
+2024,53,Tablajero(a) y/o carnicero(a) en mostrador,Frontera Norte,374.89
+2024,53,Tablajero(a) y/o carnicero(a) en mostrador,Resto del pais,269.77
+2024,54,"Tapicero(a) de vestiduras de automóviles, oficial",Frontera Norte,374.89
+2024,54,"Tapicero(a) de vestiduras de automóviles, oficial",Resto del pais,273.92
+2024,55,"Tapicero(a) en reparación de muebles, oficial",Frontera Norte,374.89
+2024,55,"Tapicero(a) en reparación de muebles, oficial",Resto del pais,273.92
+2024,56,Trabajador(a) del hogar,Frontera Norte,374.89
+2024,56,Trabajador(a) del hogar,Resto del pais,270.6
+2024,57,"Trabajador(a) social, técnico(a) en",Frontera Norte,374.89
+2024,57,"Trabajador(a) social, técnico(a) en",Resto del pais,320.65
+2024,58,Vaquero(a) ordeñador a máquina,Frontera Norte,374.89
+2024,58,Vaquero(a) ordeñador a máquina,Resto del pais,253.1
+2024,59,Velador(a),Frontera Norte,374.89
+2024,59,Velador(a),Resto del pais,257.88
+2024,60,Vendedor(a) de piso de aparatos de uso doméstico,Frontera Norte,374.89
+2024,60,Vendedor(a) de piso de aparatos de uso doméstico,Resto del pais,264.65
+2024,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Frontera Norte,374.89
+2024,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Resto del pais,260.99
+2025,1,"Albañilería, oficial de",Frontera Norte,419.88
+2025,1,"Albañilería, oficial de",Resto del pais,321.63
+2025,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Frontera Norte,419.88
+2025,2,"Boticas, farmacias y droguería, dependiente(a) de mostrador en",Resto del pais,284.3
+2025,3,"Buldózer y/o traxcavo, operador(a) de",Frontera Norte,419.88
+2025,3,"Buldózer y/o traxcavo, operador(a) de",Resto del pais,336.94
+2025,4,Cajero(a) de máquina registradora,Frontera Norte,419.88
+2025,4,Cajero(a) de máquina registradora,Resto del pais,289.24
+2025,5,Cantinero(a) preparador de bebidas,Frontera Norte,419.88
+2025,5,Cantinero(a) preparador de bebidas,Resto del pais,295.15
+2025,6,Carpintero(a) de obra negra,Frontera Norte,419.88
+2025,6,Carpintero(a) de obra negra,Resto del pais,321.63
+2025,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Frontera Norte,419.88
+2025,7,"Carpintero(a) en la fabricación y reparación de muebles, oficial",Resto del pais,316.33
+2025,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Frontera Norte,419.88
+2025,8,"Cocinero(a), mayor(a) en restaurantes, fondas y demás establecimientos de preparación y venta de alimentos",Resto del pais,325.71
+2025,9,"Colchones, oficial en fabricación y reparación de",Frontera Norte,419.88
+2025,9,"Colchones, oficial en fabricación y reparación de",Resto del pais,298.08
+2025,10,"Colocador(a) de mosaicos y azulejos, oficial",Frontera Norte,419.88
+2025,10,"Colocador(a) de mosaicos y azulejos, oficial",Resto del pais,315.21
+2025,11,"Construcción de edificios y casas habitación, yesero(a) en",Frontera Norte,419.88
+2025,11,"Construcción de edificios y casas habitación, yesero(a) en",Resto del pais,300.18
+2025,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Frontera Norte,419.88
+2025,12,"Cortador(a) en talleres y fábricas de manufactura de calzado, oficial",Resto del pais,292.31
+2025,13,Costurero(a) en confección de ropa en talleres o fábricas,Frontera Norte,419.88
+2025,13,Costurero(a) en confección de ropa en talleres o fábricas,Resto del pais,288.83
+2025,14,Costurero(a) en confección de ropa en trabajo a domicilio,Frontera Norte,419.88
+2025,14,Costurero(a) en confección de ropa en trabajo a domicilio,Resto del pais,296.41
+2025,15,Chofer acomodador(a) de automóviles en estacionamientos,Frontera Norte,419.88
+2025,15,Chofer acomodador(a) de automóviles en estacionamientos,Resto del pais,302.14
+2025,16,Chofer de camión de carga en general,Frontera Norte,419.88
+2025,16,Chofer de camión de carga en general,Resto del pais,328.23
+2025,17,Chofer de camioneta de carga en general,Frontera Norte,419.88
+2025,17,Chofer de camioneta de carga en general,Resto del pais,318.93
+2025,18,Chofer operador(a) de vehículos con grúa,Frontera Norte,419.88
+2025,18,Chofer operador(a) de vehículos con grúa,Resto del pais,306.79
+2025,19,"Draga, operador(a) de",Frontera Norte,419.88
+2025,19,"Draga, operador(a) de",Resto del pais,340.04
+2025,20,"Ebanista en fabricación y reparación de muebles, oficial",Frontera Norte,419.88
+2025,20,"Ebanista en fabricación y reparación de muebles, oficial",Resto del pais,320.89
+2025,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Frontera Norte,419.88
+2025,21,"Electricista instalador(a) y reparador(a) de instalaciones eléctricas, oficial",Resto del pais,315.21
+2025,22,"Electricista en la reparación de automóviles y camiones, oficial",Frontera Norte,419.88
+2025,22,"Electricista en la reparación de automóviles y camiones, oficial",Resto del pais,318.26
+2025,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Frontera Norte,419.88
+2025,23,"Electricista reparador(a) de motores y/o generadores en talleres de servicio, oficial",Resto del pais,306.79
+2025,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Frontera Norte,419.88
+2025,24,"Empleado(a) de góndola, anaquel o sección en tienda de autoservicio",Resto del pais,283.47
+2025,25,Encargado(a) de bodega y/o almacén,Frontera Norte,419.88
+2025,25,Encargado(a) de bodega y/o almacén,Resto del pais,293.59
+2025,26,"Ferreterías y tlapalerías, dependiente(a) en",Frontera Norte,419.88
+2025,26,"Ferreterías y tlapalerías, dependiente(a) en",Resto del pais,299.45
+2025,27,Fogonero(a) de calderas de vapor,Frontera Norte,419.88
+2025,27,Fogonero(a) de calderas de vapor,Resto del pais,309.04
+2025,28,"Gasolinero(a), oficial",Frontera Norte,419.88
+2025,28,"Gasolinero(a), oficial",Resto del pais,288.83
+2025,29,"Herrería, oficial de",Frontera Norte,419.88
+2025,29,"Herrería, oficial de",Resto del pais,311.14
+2025,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Frontera Norte,419.88
+2025,30,"Hojalatero(a) en la reparación de automóviles y camiones, oficial",Resto del pais,316.33
+2025,31,Jornalero(a) agrícola y/o trabajador(a) del campo,Frontera Norte,419.88
+2025,31,Jornalero(a) agrícola y/o trabajador(a) del campo,Resto del pais,315.19
+2025,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Frontera Norte,419.88
+2025,32,"Lubricador(a) de automóviles, camiones y otros vehículos de motor",Resto del pais,291.0
+2025,33,Manejador(a) en granja avícola,Frontera Norte,419.88
+2025,33,Manejador(a) en granja avícola,Resto del pais,280.4
+2025,34,"Maquinaria agrícola, operador(a) de",Frontera Norte,419.88
+2025,34,"Maquinaria agrícola, operador(a) de",Resto del pais,323.22
+2025,35,"Máquinas para madera en general, oficial operador(a) de",Frontera Norte,419.88
+2025,35,"Máquinas para madera en general, oficial operador(a) de",Resto del pais,309.04
+2025,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Frontera Norte,419.88
+2025,36,"Mecánico(a) en reparación de automóviles y camiones, oficial",Resto del pais,332.17
+2025,37,"Montador(a) en talleres y fábricas de calzado, oficial",Frontera Norte,419.88
+2025,37,"Montador(a) en talleres y fábricas de calzado, oficial",Resto del pais,292.31
+2025,38,Peluquero(a) y cultor(a) de belleza,Frontera Norte,419.88
+2025,38,Peluquero(a) y cultor(a) de belleza,Resto del pais,302.14
+2025,39,"Pintor(a) de automóviles y camiones, oficial",Frontera Norte,419.88
+2025,39,"Pintor(a) de automóviles y camiones, oficial",Resto del pais,311.14
+2025,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Frontera Norte,419.88
+2025,40,"Pintor(a) de casas, edificios y construcciones en general, oficial",Resto del pais,309.04
+2025,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Frontera Norte,419.88
+2025,41,"Planchador(a) a máquina en tintorerías, lavandería y establecimientos similares",Resto del pais,289.24
+2025,42,"Plomero(a) en instalaciones sanitarias, oficial",Frontera Norte,419.88
+2025,42,"Plomero(a) en instalaciones sanitarias, oficial",Resto del pais,309.59
+2025,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Frontera Norte,419.88
+2025,43,"Radiotécnico(a) reparador(a) de aparatos eléctricos y electrónicos, oficial",Resto del pais,320.89
+2025,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Frontera Norte,419.88
+2025,44,"Recamarero(a) en hoteles, moteles y otros establecimientos de hospedaje",Resto del pais,283.47
+2025,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Frontera Norte,419.88
+2025,45,"Refaccionaria de automóviles y camiones, dependiente(a) de mostrador en",Resto del pais,293.59
+2025,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Frontera Norte,419.88
+2025,46,"Reparador(a) de aparatos eléctricos para el hogar, oficial",Resto del pais,305.63
+2025,47,Reportero(a) en prensa diaria impresa,Frontera Norte,624.3
+2025,47,Reportero(a) en prensa diaria impresa,Resto del pais,624.3
+2025,48,Reportero(a) gráfico(a) en prensa diaria impresa,Frontera Norte,624.3
+2025,48,Reportero(a) gráfico(a) en prensa diaria impresa,Resto del pais,624.3
+2025,49,Repostero(a) o pastelero(a),Frontera Norte,419.88
+2025,49,Repostero(a) o pastelero(a),Resto del pais,321.63
+2025,50,"Sastrería en trabajo a domicilio, oficial de",Frontera Norte,419.88
+2025,50,"Sastrería en trabajo a domicilio, oficial de",Resto del pais,323.22
+2025,51,Secretario(a) auxiliar,Frontera Norte,419.88
+2025,51,Secretario(a) auxiliar,Resto del pais,331.5
+2025,52,Soldador(a) con soplete o con arco eléctrico,Frontera Norte,419.88
+2025,52,Soldador(a) con soplete o con arco eléctrico,Resto del pais,318.26
+2025,53,Tablajero(a) y/o carnicero(a) en mostrador,Frontera Norte,419.88
+2025,53,Tablajero(a) y/o carnicero(a) en mostrador,Resto del pais,302.14
+2025,54,"Tapicero(a) de vestiduras de automóviles, oficial",Frontera Norte,419.88
+2025,54,"Tapicero(a) de vestiduras de automóviles, oficial",Resto del pais,306.79
+2025,55,"Tapicero(a) en reparación de muebles, oficial",Frontera Norte,419.88
+2025,55,"Tapicero(a) en reparación de muebles, oficial",Resto del pais,306.79
+2025,56,Trabajador(a) del hogar,Frontera Norte,419.88
+2025,56,Trabajador(a) del hogar,Resto del pais,303.07
+2025,57,"Trabajador(a) social, técnico(a) en",Frontera Norte,419.88
+2025,57,"Trabajador(a) social, técnico(a) en",Resto del pais,359.13
+2025,58,Vaquero(a) ordeñador a máquina,Frontera Norte,419.88
+2025,58,Vaquero(a) ordeñador a máquina,Resto del pais,283.47
+2025,59,Velador(a),Frontera Norte,419.88
+2025,59,Velador(a),Resto del pais,288.83
+2025,60,Vendedor(a) de piso de aparatos de uso doméstico,Frontera Norte,419.88
+2025,60,Vendedor(a) de piso de aparatos de uso doméstico,Resto del pais,296.41
+2025,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Frontera Norte,419.88
+2025,61,"Zapatero(a) en talleres de reparación de calzado, oficial",Resto del pais,292.31

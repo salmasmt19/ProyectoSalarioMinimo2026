@@ -1,8 +1,11 @@
+
 import pandas as pd
 
 
 def transformar_datos():
     datos = pd.read_csv("salarios_2023_2025.csv")
+
+    datos = datos.rename(columns={"anio": "año"})
 
     print("Datos originales:")
     print(datos.head())
@@ -24,7 +27,7 @@ def transformar_datos():
     datos["salario_anual"] = datos["salario_diario"] * 365
 
     datos = datos.sort_values(
-        by=["anio", "numero_profesion", "zona"]
+        by=["año", "numero_profesion", "zona"]
     )
 
     print("\nDatos transformados:")

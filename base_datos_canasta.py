@@ -8,6 +8,8 @@ def insertar_canasta():
     carpeta = Path(__file__).parent
     datos = pd.read_csv(carpeta / "canasta_2020_2025.csv")
 
+    datos = datos.rename(columns={"anio": "año"})
+
     conexion = conectar()
     cursor = conexion.cursor()
 
@@ -16,17 +18,17 @@ def insertar_canasta():
             """
             IF NOT EXISTS (
                 SELECT 1 FROM CanastaAlimentaria
-                WHERE anio = ? AND mes = ? AND ambito = ?
+                WHERE [año] = ? AND mes = ? AND ambito = ?
             )
             INSERT INTO CanastaAlimentaria (
-                anio, mes, ambito, costo_canasta
+                [año], mes, ambito, costo_canasta
             )
             VALUES (?, ?, ?, ?)
             """,
-            int(fila["anio"]),
+            int(fila["año"]),
             int(fila["mes"]),
             fila["ambito"],
-            int(fila["anio"]),
+            int(fila["año"]),
             int(fila["mes"]),
             fila["ambito"],
             float(fila["costo_canasta"])

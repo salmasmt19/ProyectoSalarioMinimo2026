@@ -30,6 +30,7 @@ def extraer_canasta():
         "Julio": 7, "Agosto": 8, "Septiembre": 9,
         "Octubre": 10, "Noviembre": 11, "Diciembre": 12
     }
+
     datos["mes"] = datos["mes"].astype(str).str.strip()
     datos["mes"] = datos["mes"].map(meses)
     datos["año"] = datos["año"].astype(int)

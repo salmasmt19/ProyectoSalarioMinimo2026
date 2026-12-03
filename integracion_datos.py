@@ -3,12 +3,13 @@ import pandas as pd
 from base_datos import conectar
 
 
+
 def integrar_datos():
     conexion = conectar()
     cursor = conexion.cursor()
 
     cursor.execute("""
-        SELECT s.anio, z.nombre_zona AS zona,
+        SELECT s.[año], z.nombre_zona AS zona,
                s.salario_diario
         FROM SalarioGeneral s
         INNER JOIN Zona z
@@ -17,17 +18,17 @@ def integrar_datos():
 
     salarios = pd.DataFrame.from_records(
         cursor.fetchall(),
-        columns=["anio", "zona", "salario_diario"]
+        columns=["año", "zona", "salario_diario"]
     )
 
     cursor.execute("""
-        SELECT anio, mes, ambito, costo_canasta
+        SELECT [año], mes, ambito, costo_canasta
         FROM CanastaAlimentaria
     """)
 
     canasta = pd.DataFrame.from_records(
         cursor.fetchall(),
-        columns=["anio", "mes", "ambito", "costo_canasta"]
+        columns=["año", "mes", "ambito", "costo_canasta"]
     )
 
     cursor.close()
@@ -41,7 +42,7 @@ def integrar_datos():
     datos = pd.merge(
         salarios,
         canasta,
-        on="anio",
+        on="año",
         how="inner"
     )
 
@@ -56,7 +57,7 @@ def integrar_datos():
     datos = datos.round(2)
 
     datos = datos.sort_values(
-        by=["anio", "mes", "zona", "ambito"]
+        by=["año", "mes", "zona", "ambito"]
     )
 
     print("Datos integrados:")

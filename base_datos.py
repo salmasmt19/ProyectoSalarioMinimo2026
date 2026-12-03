@@ -17,12 +17,12 @@ def conectar():
 def insertar_datos():
     datos = pd.read_csv("salarios_limpios.csv")
 
-    conexion = conectar()
-    cursor = conexion.cursor()
-
     profesiones = datos[["numero_profesion", "profesion"]].drop_duplicates(
         subset=["numero_profesion"]
     )
+
+    conexion = conectar()
+    cursor = conexion.cursor()
 
     for i, fila in profesiones.iterrows():
         cursor.execute(
@@ -65,20 +65,20 @@ def insertar_datos():
             """
             IF NOT EXISTS (
                 SELECT 1 FROM Salario
-                WHERE anio = ?
+                WHERE [año] = ?
                 AND id_profesion = ?
                 AND id_zona = ?
             )
             INSERT INTO Salario (
-                anio, id_profesion, id_zona,
+                [año], id_profesion, id_zona,
                 salario_diario, salario_mensual, salario_anual
             )
             VALUES (?, ?, ?, ?, ?, ?)
             """,
-            int(fila["anio"]),
+            int(fila["año"]),
             int(fila["numero_profesion"]),
             id_zona,
-            int(fila["anio"]),
+            int(fila["año"]),
             int(fila["numero_profesion"]),
             id_zona,
             float(fila["salario_diario"]),

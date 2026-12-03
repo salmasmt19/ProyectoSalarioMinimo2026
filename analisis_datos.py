@@ -1,4 +1,3 @@
-
 import pandas as pd
 
 
@@ -10,14 +9,14 @@ def analizar_datos():
 
     print("\nPromedio de canasta por año y ámbito:")
     promedio_canasta = datos.groupby(
-        ["anio", "ambito"]
+        ["año", "ambito"]
     )["costo_canasta"].mean().round(2)
 
     print(promedio_canasta)
 
     print("\nPromedio de porcentaje por año y zona:")
     promedio_porcentaje = datos.groupby(
-        ["anio", "zona", "ambito"]
+        ["año", "zona", "ambito"]
     )["porcentaje_canasta"].mean().round(2)
 
     print(promedio_porcentaje)

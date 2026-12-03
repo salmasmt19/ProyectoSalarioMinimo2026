@@ -14,7 +14,7 @@ URLS_SALARIOS = {
 }
 
 # Lineas de pobreza (INEGI)
-URL_CANASTA = "PEGAR_AQUI_LA_LIGA_DEL_EXCEL_DE_INEGI"
+URL_CANASTA = "https://www.inegi.org.mx/contenidos/desarrollosocial/lp/tabulados/lp_2026.xlsx"
 
 
 def descargar_archivo(url, nombre):

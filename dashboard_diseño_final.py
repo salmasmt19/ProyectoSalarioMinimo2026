@@ -521,6 +521,8 @@ elif pagina == "📈 Evolución salarial":
                 "Resto del pais": MORADO
             }
         )
+        # Cada zona desde cero, sin sumar una sobre otra
+        fig.update_traces(stackgroup=None, fill="tozeroy")
         fig.update_xaxes(dtick=1)
     else:
         fig = px.bar(
